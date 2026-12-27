@@ -1,4 +1,4 @@
-FROM ruby:3.3-alpine
+FROM ruby:4.1-alpine
 
 RUN apk add --no-cache --update \
     build-base \
